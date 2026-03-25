@@ -154,7 +154,9 @@
                 { "id": "cryptomator", "name": "Cryptomator" },
                 { "id": "pcloud", "name": "pCloud" },
                 { "id": "syncthing", "name": "Syncthing" },
-                { "id": "murena_workspace", "name": "Murena Workspace" }
+                { "id": "murena_workspace", "name": "Murena Workspace" },
+				{ "id": "filerun", "name": "FileRun" },
+				{ "id": "filestash", "name": "FileStash" }
             ]
         },
         {
@@ -198,7 +200,8 @@
                 { "id": "1password", "name": "1Password" },
                 { "id": "vaultwarden", "name": "Vaultwarden" },
                 { "id": "stratum", "name": "Stratum" },
-                { "id": "2fas_auth", "name": "2FAS Auth" }
+                { "id": "2fas_auth", "name": "2FAS Auth" },
+				{ "id": "token2", "name": "Token2" }
             ]
         },
         {
@@ -239,7 +242,9 @@
                 { "id": "no_vpn", "name": "No VPN" },
                 { "id": "nordvpn", "name": "NordVPN" },
                 { "id": "expressvpn", "name": "ExpressVPN" },
-                { "id": "surfshark", "name": "Surfshark" }
+                { "id": "surfshark", "name": "Surfshark" },
+				{ "id": "vpn_by_google", "name": "VPN by Google" },
+				{ "id": "warp", "name": "Cloudflare WARP" }
             ],
             "private_alternatives": [
                 { "id": "mullvad_vpn", "name": "Mullvad VPN" },
@@ -381,7 +386,8 @@
                 { "id": "nixos", "name": "NixOS" },
                 { "id": "tiger_os", "name": "Tiger OS" },
 				{ "id": "opensuse", "name": "OpenSUSE" },
-				{ "id":"zorin_os", "name": "Zorin OS" }
+				{ "id":"zorin_os", "name": "Zorin OS" },
+				{ "id": "cachy_os", "name":"Cachy OS" }
             ]
         },
         {
@@ -436,7 +442,8 @@
                 { "id": "Collabora", "name": "Collabora" },
                 { "id": "OnlyOffice", "name": "OnlyOffice" },
                 { "id": "OpenOffice", "name": "OpenOffice" },
-                { "id": "CryptPad", "name": "CryptPad" }
+                { "id": "CryptPad", "name": "CryptPad" },
+				{ "id": "Ellipsus", "name": "Ellipsus" }
              ]
         }
     ]
